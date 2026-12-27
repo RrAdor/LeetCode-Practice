@@ -17,6 +17,7 @@ A collection of Python solutions to LeetCode problems.
 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | [`asteroid_collision.py`](asteroid_collision.py) | Stack-based collision resolution | O(n) | O(n) |
 | [2390. Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | [`removing_stars_from_a_string.py`](removing_stars_from_a_string.py) | Character stack | O(n) | O(n) |
 | [1657. Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/) | [`LC1657.py`](LC1657.py) | Character-frequency comparison | O(n) | O(1) |
+| [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [`34.py`](34.py) | Two binary searches with left/right bias | O(log n) | O(1) |
 
 ## Problem Details
 
@@ -135,4 +136,15 @@ distributions to decide whether two strings are close.
 
 ```bash
 python3 LC1657.py
+```
+
+### Find First and Last Position of Element in Sorted Array
+
+[`34.py`](34.py) uses two binary searches to find the leftmost and rightmost
+positions of `target` in a sorted array.
+
+```python
+solution = Solution()
+solution.searchRange([5, 7, 7, 8, 8, 10], 8)
+# [3, 4]
 ```
