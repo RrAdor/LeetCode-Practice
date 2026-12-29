@@ -19,6 +19,7 @@ A collection of Python solutions to LeetCode problems.
 | [1657. Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/) | [`LC1657.py`](LC1657.py) | Character-frequency comparison | O(n) | O(1) |
 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [`MergeTwoSortedLists.py`](MergeTwoSortedLists.py) | Recursive linked-list merge | O(n + m) | O(n + m) |
 | [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [`34.py`](34.py) | Two binary searches with left/right bias | O(log n) | O(1) |
+| [67. Add Binary](https://leetcode.com/problems/add-binary/) | [`AddBinary.py`](AddBinary.py) | Convert binary strings to integers, add, and convert back | O(n) | O(n) |
 
 ## Problem Details
 
@@ -159,4 +160,14 @@ positions of `target` in a sorted array.
 solution = Solution()
 solution.searchRange([5, 7, 7, 8, 8, 10], 8)
 # [3, 4]
+```
+
+### Add Binary
+
+[`AddBinary.py`](AddBinary.py) converts two binary strings to integers, adds
+them, and converts the sum back to binary.
+
+```bash
+python3 AddBinary.py
+# 11 + 1 -> 100
 ```
