@@ -17,6 +17,7 @@ A collection of Python solutions to LeetCode problems.
 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | [`asteroid_collision.py`](asteroid_collision.py) | Stack-based collision resolution | O(n) | O(n) |
 | [2390. Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | [`removing_stars_from_a_string.py`](removing_stars_from_a_string.py) | Character stack | O(n) | O(n) |
 | [1657. Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/) | [`LC1657.py`](LC1657.py) | Character-frequency comparison | O(n) | O(1) |
+| [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [`MergeTwoSortedLists.py`](MergeTwoSortedLists.py) | Recursive linked-list merge | O(n + m) | O(n + m) |
 | [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [`34.py`](34.py) | Two binary searches with left/right bias | O(log n) | O(1) |
 
 ## Problem Details
@@ -136,6 +137,17 @@ distributions to decide whether two strings are close.
 
 ```bash
 python3 LC1657.py
+```
+
+### Merge Two Sorted Lists
+
+[`MergeTwoSortedLists.py`](MergeTwoSortedLists.py) merges two sorted linked
+lists by recursively choosing the smaller head node and returning the remaining
+merged list.
+
+```bash
+python3 MergeTwoSortedLists.py
+# 1 1 2 3 4 4
 ```
 
 ### Find First and Last Position of Element in Sorted Array
