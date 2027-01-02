@@ -18,8 +18,10 @@ A collection of Python solutions to LeetCode problems.
 | [2390. Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | [`removing_stars_from_a_string.py`](removing_stars_from_a_string.py) | Character stack | O(n) | O(n) |
 | [1657. Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/) | [`LC1657.py`](LC1657.py) | Character-frequency comparison | O(n) | O(1) |
 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [`MergeTwoSortedLists.py`](MergeTwoSortedLists.py) | Recursive linked-list merge | O(n + m) | O(n + m) |
+| [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | [`OddEvenLinkList.py`](OddEvenLinkList.py) | Separate odd and even-indexed nodes, then connect the lists | O(n) | O(1) |
 | [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [`34.py`](34.py) | Two binary searches with left/right bias | O(log n) | O(1) |
 | [67. Add Binary](https://leetcode.com/problems/add-binary/) | [`AddBinary.py`](AddBinary.py) | Convert binary strings to integers, add, and convert back | O(n) | O(n) |
+| [258. Add Digits](https://leetcode.com/problems/add-digits/) | [`AddDigits.py`](AddDigits.py) | Repeatedly sum decimal digits until one digit remains | O(log n) | O(log n) |
 
 ## Problem Details
 
@@ -151,6 +153,17 @@ python3 MergeTwoSortedLists.py
 # 1 1 2 3 4 4
 ```
 
+### Odd Even Linked List
+
+[`OddEvenLinkList.py`](OddEvenLinkList.py) maintains separate pointers for odd
+and even-positioned nodes, then connects the even-positioned list after the
+odd-positioned list.
+
+```bash
+python3 OddEvenLinkList.py
+# 1 3 2 4
+```
+
 ### Find First and Last Position of Element in Sorted Array
 
 [`34.py`](34.py) uses two binary searches to find the leftmost and rightmost
@@ -170,4 +183,14 @@ them, and converts the sum back to binary.
 ```bash
 python3 AddBinary.py
 # 11 + 1 -> 100
+```
+
+### Add Digits
+
+[`AddDigits.py`](AddDigits.py) repeatedly sums the decimal digits of `num`
+until the result has only one digit.
+
+```bash
+python3 AddDigits.py
+# 38 -> 2
 ```
