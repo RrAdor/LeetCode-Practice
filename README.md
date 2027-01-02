@@ -22,6 +22,7 @@ A collection of Python solutions to LeetCode problems.
 | [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [`34.py`](34.py) | Two binary searches with left/right bias | O(log n) | O(1) |
 | [67. Add Binary](https://leetcode.com/problems/add-binary/) | [`AddBinary.py`](AddBinary.py) | Convert binary strings to integers, add, and convert back | O(n) | O(n) |
 | [258. Add Digits](https://leetcode.com/problems/add-digits/) | [`AddDigits.py`](AddDigits.py) | Repeatedly sum decimal digits until one digit remains | O(log n) | O(log n) |
+| [2130. Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | [`TwinSum.py`](TwinSum.py) | Store node values in a deque and sum matching twins | O(n) | O(n) |
 
 ## Problem Details
 
@@ -193,4 +194,15 @@ until the result has only one digit.
 ```bash
 python3 AddDigits.py
 # 38 -> 2
+```
+
+### Maximum Twin Sum of a Linked List
+
+[`TwinSum.py`](TwinSum.py) stores all linked-list values in a deque, then
+removes values from both ends. Each pair is the sum of a twin pair, and the
+largest pair sum is returned.
+
+```bash
+python3 TwinSum.py
+# 4 2 2 3 -> 7
 ```
